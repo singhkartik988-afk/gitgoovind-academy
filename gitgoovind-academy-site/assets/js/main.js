@@ -1,0 +1,1 @@
+console.log("Gitgoovind Academy Website Loaded");
